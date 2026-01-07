@@ -1,0 +1,51 @@
+WarehouseID,WarehouseName,Region,City
+1,Central Logistics Hub,North,Mumbai
+2,NorthPoint Distribution Center,North,Delhi
+3,MetroStorage Facility,North,Bengaluru
+4,Apex Freight Warehouse,East,Hyderabad
+5,GoldenGate Storage Depot,North,Chennai
+6,PrimeLine Fulfillment Center,South,Kolkata
+7,NovaCargo Warehouse,North,Pune
+8,UrbanBulk Storage,North,Jaipur
+9,BlueRidge Distribution Hub,East,Ahmedabad
+10,Horizon Mega Warehouse,West,Chandigarh
+11,Titan Freight Depot,West,New York
+12,EliteCargo Center,South,Los Angeles
+13,SwiftStore Logistics,West,Chicago
+14,GreenField Storage House,West,Houston
+15,RiverStone Distribution Center,North,Phoenix
+16,StarLink Warehousing,West,San Francisco
+17,AlphaStorage Facility,East,Miami
+18,PureLogix Distribution,East,Seattle
+19,CrownPoint Inventory Depot,West,Dallas
+20,SilverStream Fulfillment,North,Boston
+21,GrandBridge Logistics Hub,North,Berlin
+22,EastSide Cargo Center,East,Munich
+23,EverStore Warehouse,West,Frankfurt
+24,RapidRoute Distribution Hub,South,Hamburg
+25,OakLeaf Storage Depot,North,Cologne
+26,MegaMax Distribution Center,West,Stuttgart
+27,WestStar Fulfillment House,West,Düsseldorf
+28,OceanView Storage Hub,North,Leipzig
+29,NorthGrid Inventory Center,West,Dortmund
+30,ProMove Warehouse,North,Nuremberg
+31,UrbanGate Logistics Depot,West,São Paulo
+32,ClearPath Storage Facility,North,Rio de Janeiro
+33,NextEra Fulfillment Hub,North,Brasília
+34,BluePeak Distribution House,South,Salvador
+35,TrueValue Warehouse,North,Fortaleza
+36,TerraNova Cargo Center,South,Curitiba
+37,SkyBridge Storage Hub,South,Manaus
+38,FusionPoint Logistics,South,Recife
+39,EarthWave Distribution Depot,North,Porto Alegre
+40,UnifiedCargo Warehouse,North,Belem
+41,RedRiver Storage Center,West,Beijing
+42,MaxPro Inventory Hub,North,Shanghai
+43,EcoLine Fulfillment House,West,Guangzhou
+44,SilverRock Cargo Depot,West,Shenzhen
+45,VentureLine Warehouse,East,Chengdu
+46,MetroGate Distribution Center,East,Wuhan
+47,OptimaBulk Storage House,South,Chongqing
+48,NorthStar Logistics Hub,West,Hangzhou
+49,StarStone Fulfillment Facility,East,Tianjin
+50,UnityLogix Warehouse,South,Nanjing
